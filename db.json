@@ -1,0 +1,23 @@
+{
+  "allatok": [
+    {
+      "id": "2",
+      "faj": "Bernáthegyi",
+      "nev": "Ragyás",
+      "kor": 5
+    },
+    {
+      "faj": "ElefántKA",
+      "nev": "Fáncsi",
+      "kor": "100",
+      "id": "rDZ4vOefrgc"
+    },
+    {
+      "nev": "qwsaSA",
+      "faj": "ASDADSA",
+      "kor": "11",
+      "id": "Gl6AK0RJ4iw"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
